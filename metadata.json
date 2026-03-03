@@ -1,0 +1,8 @@
+{
+  "name": "GovPath Academy",
+  "description": "A comprehensive government job preparation platform featuring AI-powered mock tests from PDFs, study schedules, curated video lessons, and real-time job notifications.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
